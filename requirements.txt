@@ -1,0 +1,6 @@
+streamlit
+streamlit-autorefresh
+yfinance
+python-dotenv
+requests
+beautifulsoup4
