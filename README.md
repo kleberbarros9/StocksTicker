@@ -69,7 +69,7 @@ Acesse em seguida:
 ## 👤 Autor
 **Kleber Barros**  
 Professor e pesquisador – UFRPE  
-📧 Contato: kleber.barros@ufrpe.br  
+📧 Contato: knnob9@gmail.com  
 
 ---
 
