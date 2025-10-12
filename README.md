@@ -1,6 +1,3 @@
-# StocksTicker
-
-=======
 # 📈 StocksTicker – Monitor de Ações e Criptomoedas (Google Finance + Telegram)
 
 O **StocksTicker** é um aplicativo desenvolvido em **Python + Streamlit** que monitora **ações da B3** e **criptomoedas cotadas em dólar (USD)** utilizando dados do **Google Finance**.  
@@ -35,7 +32,7 @@ cd StocksTicker
 ```bash
 python -m venv venv
 source venv/bin/activate        # Linux/Mac
-venv\Scripts\activate         # Windows
+venv\Scripts\activate           # Windows
 ```
 
 ### 3️⃣ Instalar as dependências
@@ -53,6 +50,40 @@ Se desejar enviar alertas para múltiplos usuários, adicione seus **chat_ids** 
 ```json
 [0123456789, 1234567890]
 ```
+
+---
+
+## 🤖 Setup do Bot no Telegram
+
+Para que o **StocksTicker** envie alertas via **Telegram**, é necessário criar e configurar um **bot**.  
+Siga os passos abaixo:
+
+1. No Telegram, procure pelo usuário **@BotFather**.  
+2. Envie o comando:
+   ```
+   /newbot
+   ```
+3. Escolha um **nome** e um **nome de usuário** (que sempre termina com “bot”, ex: `StocksTickerBot`).  
+4. O BotFather retornará uma **API key**, algo como:
+   ```
+   1234567890:ABCdefGHIjklMNOpqrSTUvwxYZ
+   ```
+   Guarde esse valor — ele será o seu **<API_BOT>** e deve ser colocado no arquivo `.env`:
+   ```
+   TELEGRAM_TOKEN=<API_BOT>
+   ```
+5. Para testar, abra o chat com o bot recém-criado no Telegram:
+   ```
+   @NOME_DO_BOT
+   ```
+   Agora você já pode conversar com ele.
+
+6. Para obter os **chat_ids** dos usuários que interagiram com o bot, acesse:
+   ```
+   https://api.telegram.org/bot<API_BOT>/getUpdates
+   ```
+   O campo `"chat":{"id": ... }` retornará o ID de cada usuário.  
+   Esses IDs devem ser adicionados no arquivo `subscribers.json` para receber notificações.
 
 ---
 
@@ -75,4 +106,3 @@ Professor e pesquisador – UFRPE
 ## 📜 Licença
 Este projeto está licenciado sob os termos da **MIT License**.  
 Consulte o arquivo LICENSE ou acesse: [https://opensource.org/licenses/MIT](https://opensource.org/licenses/MIT)
->>>>>>> 184aba2 (Versão inicial do StocksTicker)
